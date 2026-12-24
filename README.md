@@ -1,66 +1,29 @@
 # Peter Jackson’s King Kong — Türkçe yama
 
-[King Kong Recompiled v2.1.5](https://github.com/TekRantGaming/king-kong-recompiled/tree/v2.1.5) için Windows Türkçe yaması. Hazırlayan [blacktigeriso](https://github.com/blacktigeriso).
+[King Kong Recompiled v2.1.5](https://github.com/TekRantGaming/king-kong-recompiled/releases/tag/v2.1.5) Windows sürümü için Türkçe yama. Hazırlayan [blacktigeriso](https://github.com/blacktigeriso).
 
-Başlatıcı, duraklatma ve ayarlar menülerini, oyun içi metinleri, tuş yönergelerini ve yerel ara sahne altyazılarını kapsar. Oyun içi Türkçe metin eşleştirmeleri ve arşiv kayıtları doğrulandı. Her sahne baştan sona oynanarak test edilmedi. İsteğe bağlı PS2 videolarının tüm konuşmaları için Türkçe altyazı doğrulanmadı.
+## Kolay kurulum
 
-## Gerekenler
+1. [Son sürümden KingKongTurkceKurulum.exe dosyasını indirin](https://github.com/blacktigeriso/King-Kong-Turkce/releases/latest).
+2. Oyunu kapatın. Kurucuyu açın ve **Gözat** ile king_kong.exe bulunan klasörü seçin.
+3. **Yamayı kur** düğmesine basın. İşlem tamamlanınca oyunu açıp altyazıları etkinleştirin.
+4. Geri dönmek için kurucuyu açıp aynı klasörü seçin ve **Geri al** düğmesine basın.
 
-- Windows, Python 3.9 veya üstü ve Git
-- Recompiled v2.1.5 kaynak kodu
-- Oyunun kendi Xbox 360 disk kopyasından elde edilmiş ISO ve portun [derleme gereksinimleri](https://github.com/TekRantGaming/king-kong-recompiled/tree/v2.1.5)
-- Derleme için yaklaşık 15 GB boş alan, Visual Studio C++/Clang Build Tools, CMake ve Ninja. Portun kurucusu eksik araçları yüklemeyi önerebilir.
+Python, Git ve kaynak kod derlemesi gerekmez. Kurucu orijinal EXE ve değişen arşiv kayıtlarını yedekler. Yedek klasörlerini geri alma tamamlanana kadar silmeyin. Geri almadan sonra tekrar kurmak isterseniz korunan iki yedek klasörünü başka bir yere taşıyın.
 
-Bu depo oyun dosyalarını veya ISO içermez. Hazır bir Recompiled EXE üzerine yalnızca sözlük kopyalamak tüm çeviriyi etkinleştirmez. Türkçe kodun derlenmesi gerekir.
+## Uyumluluk
 
-## Kurulum
+- Resmî Windows x64 v2.1.5 paketindeki temiz king_kong.exe desteklenir. SHA-256 değeri 3402830d2a81b125a935fd4829b4fc851cf25371f636dcf009b40f3034b1e28b olmalıdır.
+- Oyun arşivi de doğrulanır. Farklı sürüm veya değiştirilmiş dosya varsa kurucu işlemi durdurur.
+- Yama başlatıcı ve ayar menülerini, oyun içi metinleri, tuş yönergelerini ve yerel ara sahne altyazılarını kapsar. Her sahne baştan sona oynanarak doğrulanmadı. İsteğe bağlı PS2 videolarının tüm konuşmaları için Türkçe altyazı doğrulanmadı.
+- Kurucu imzasızdır. Windows ilk çalıştırmada yayıncı uyarısı gösterebilir. Dosyayı yalnızca bu deponun sürümler sayfasından indirin.
 
-1. Bu depoda **Code → Download ZIP** seçip ZIP'i çıkarın. Git kullanıyorsanız depoyu klonlayabilirsiniz.
-2. PowerShell açıp resmi kaynağı indirin.
+Kurulum ve geri alma, resmî EXE ve gerçek arşiv kayıtlarıyla oluşturulan test ortamında doğrulandı. Oyunun kendisi bu kurucu ile baştan sona oynanarak test edilmedi.
 
-   ~~~powershell
-   git clone --branch v2.1.5 --depth 1 https://github.com/TekRantGaming/king-kong-recompiled.git
-   ~~~
+## Kaynak ve geliştiriciler
 
-3. Yama klasöründe PowerShell açın. Aşağıdaki yolları kendi klasörlerinize göre değiştirin.
+Kurucu kaynakları KolayKurulum.py ve Kurulum.py dosyalarındadır. patches klasörü fark dosyalarını ve Türkçe arayüz sözlüğünü içerir. Kurucuyu yeniden oluşturmak için Python 3 ile Build-Installer.ps1 çalıştırılabilir.
 
-   ~~~powershell
-   py -3 .\Kurulum.py --source "C:\KingKong\king-kong-recompiled"
-   ~~~
+Kaynak yaması ayrıca patches/king-kong-v2.1.5.patch içindedir. Geliştirme için resmi v2.1.5 kaynağına Kurulum.py --source KAYNAK_KLASORU ile uygulanabilir. Kaynağı derledikten sonra farklı EXE oluşacağından kolay kurucu o EXE’yi desteklemez.
 
-4. Kaynak klasöründe resmi kurucuyu çalıştırın. Kendi ISO dosyanızı seçin. Daha önce derleme yaptıysanız yeni bir çıktı klasörü kullanın.
-
-   ~~~powershell
-   cd "C:\KingKong\king-kong-recompiled"
-   powershell -ExecutionPolicy Bypass -File .\Build-KingKong.ps1 -Iso "C:\KingKong\KingKong.iso" -OutDir "C:\KingKong\TurkceOyun" -NoLaunch -NoShortcut
-   ~~~
-
-5. Oyun kapalıyken yama klasörüne dönün ve arşiv yamasını uygulayın.
-
-   ~~~powershell
-   py -3 .\Kurulum.py --game "C:\KingKong\TurkceOyun"
-   ~~~
-
-6. TurkceOyun\king_kong.exe dosyasını açın. Ayarlarda altyazıları etkinleştirin.
-
-## Kontrol ve geri alma
-
-~~~powershell
-py -3 .\Kurulum.py --game "C:\KingKong\TurkceOyun" --check
-py -3 .\Kurulum.py --game "C:\KingKong\TurkceOyun" --restore
-py -3 .\Kurulum.py --source "C:\KingKong\king-kong-recompiled" --restore
-~~~
-
-Arşivdeki 54 kaydın boyutu ve SHA-256 değerleri doğrulanır. Uyuşmayan veya kısmen yamalanmış arşivlerde işlem durur. Kurulum, oyun klasöründe .king-kong-tr-backup içine değişen kayıtların yedeğini koyar. Geri almadan önce oyunu kapatın. Geri alma derlenmiş EXE'yi değiştirmez. Tamamen İngilizceye dönmek için temiz kaynaktan yeniden derleyin veya temiz oyun kurulumunuzu kullanın. Yedek klasörünü geri alma tamamlanana kadar silmeyin.
-
-## Sorun giderme
-
-- Kaynak yaması eşleşmiyorsa temiz v2.1.5 kaynağını kullanın. Yama farklı port sürümlerini desteklemez.
-- Arşiv uyuşmuyorsa başka bir sürüm veya önceden değiştirilmiş dosya kullanılıyor olabilir. Kurucu dosyayı değiştirmez.
-- Menüler İngilizceyse turkish-ui.tsv dosyasının king_kong.exe yanında bulunduğunu ve yamalı kaynaktan derlediğinizi kontrol edin.
-- Bölüm seçimi ve Yeni Oyun farklı sahne yolları kullanabilir. PS2 video seçeneği ve altyazı ayarını kontrol edin.
-- Hata bildirirken sürümü, hata mesajını ve ilgili sahnenin adını paylaşın.
-
-## Kaynak ve lisans
-
-Kaynak değişiklikleri GPL-3.0 lisansı altında sunulur. Bkz. [LICENSE](LICENSE). Portun asıl geliştiricileri [TekRantGaming ve katkıda bulunanlardır](https://github.com/TekRantGaming/king-kong-recompiled). Oyun ve marka hakları sahiplerine aittir. Bu çalışma bağımsız bir çeviri yamasıdır.
+Oyun dosyaları ve ISO bu depoda bulunmaz. Kaynak değişiklikleri GPL-3.0 lisansı altındadır. Bkz. [LICENSE](LICENSE). Portun geliştiricileri [TekRantGaming ve katkıda bulunanlardır](https://github.com/TekRantGaming/king-kong-recompiled). Oyun ve marka hakları sahiplerine aittir.
