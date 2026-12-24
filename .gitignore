@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.iso
+*.bf
+*.xex
+.king-kong-tr-backup/

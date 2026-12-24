@@ -1,0 +1,1013 @@
+Play	Oyna
+Play Online Co-op	Çevrimiçi Birlikte Oyna
+Settings	Ayarlar
+Workshop	Atölye
+The Workshop	Atölye
+Achievements	Başarımlar
+Benchmark	Performans Testi
+Quit	Çık
+Continue	Devam Et
+New game	Yeni Oyun
+Load game	Oyun Yükle
+Chapter select	Bölüm Seçimi
+Paused	Duraklatıldı
+Resume	Devam Et
+Score	Puan
+Start again	Yeniden Başlat
+Return to main menu	Ana Menüye Dön
+Quit game	Oyundan Çık
+Leave	Ayrıl
+Leave the game and close it?	Oyundan çıkılsın mı?
+Home	Ana Menü
+Display	Ekran
+Graphics	Grafikler
+Gameplay	Oynanış
+Controls	Kontroller
+Cheats	Hileler
+About	Hakkında
+Audio	Ses
+Subtitles	Altyazılar
+Game audio	Oyun Sesi
+Master volume	Ana Ses Seviyesi
+Voices volume	Konuşma Sesi
+Effects volume	Efekt Sesi
+Music volume	Müzik Sesi
+Music	Müzik
+Sound	Ses
+Language	Dil
+Back	Geri
+Select	Seç
+Cancel	İptal
+Close	Kapat
+Apply	Uygula
+Reset	Sıfırla
+Default	Varsayılan
+Reset page	Sayfayı Sıfırla
+Settings saved	Ayarlar kaydedildi
+Scroll	Kaydır
+Change	Değiştir
+On	Açık
+Off	Kapalı
+Yes	Evet
+No	Hayır
+OK	Tamam
+Done	Tamamlandı
+Next	İleri
+Previous	Önceki
+Save	Kaydet
+Saves	Kayıtlar
+Chapter	Bölüm
+Slot {0}	Yuva {0}
+Empty	Boş
+No save yet	Henüz kayıt yok
+Last saved	Son Kayıt
+Name	Ad
+Overwrite	Üzerine Yaz
+Change save	Kaydı Değiştir
+Best score: {0}	En iyi puan: {0}
+New	Yeni
+Low	Düşük
+Medium	Orta
+High	Yüksek
+Ultra	Çok Yüksek
+Native	Doğal
+Quality	Kalite
+Balanced	Dengeli
+Performance	Performans
+Ultra Performance	En Yüksek Performans
+Custom	Özel
+Resolution	Çözünürlük
+Window	Pencere
+Window mode	Pencere Modu
+Windowed	Pencereli
+Fullscreen	Tam Ekran
+Borderless	Kenarlıksız
+Picture	Görüntü
+Aspect ratio	En Boy Oranı
+Stretch	Genişlet
+Window size	Pencere Boyutu
+Monitor	Monitör
+Look	Görünüm
+Original Xbox 360	Orijinal Xbox 360
+Modern	Modern
+Preset	Ön Ayar
+Upscaler	Görüntü Ölçekleyici
+Upscaler mode	Ölçekleme Modu
+Render quality	İşleme Kalitesi
+Internal resolution	Dahili Çözünürlük
+Image	Görüntü
+Antialiasing	Kenar Yumuşatma
+Texture filtering	Doku Filtreleme
+Ambient occlusion	Ortam Gölgelendirmesi
+Global illumination	Küresel Aydınlatma
+AO strength	AO Gücü
+AO quality	AO Kalitesi
+Effects	Efektler
+Motion blur	Hareket Bulanıklığı
+Screen blur	Ekran Bulanıklığı
+Distance fog	Uzak Mesafe Sisi
+Unlimited	Sınırsız
+Frame rate	Kare Hızı
+Field of view	Görüş Alanı
+Extras	Ekstralar
+Frame counter	FPS Sayacı
+Hidden	Gizli
+Shown	Görünür
+Startup logos	Başlangıç Logoları
+Skip	Atla
+Controller	Oyun Kumandası
+Input	Girdi
+Keyboard & mouse	Klavye ve Fare
+Keyboard and mouse	Klavye ve Fare
+Button prompts	Tuş Göstergeleri
+Keyboard	Klavye
+Camera sensitivity	Kamera Hassasiyeti
+Camera response	Kamera Tepkisi
+Original	Orijinal
+Camera horizontal	Yatay Kamera
+Camera vertical	Dikey Kamera
+Normal	Normal
+Inverted	Ters
+Left stick	Sol Analog
+Invert X	X Eksenini Ters Çevir
+Invert Y	Y Eksenini Ters Çevir
+Both	Her İkisi
+Stick deadzone	Analog Ölü Bölgesi
+Aim	Nişan Al
+Hold	Basılı Tut
+Toggle	Değiştir
+Vibration	Titreşim
+Vibration strength	Titreşim Gücü
+Mouse sensitivity	Fare Hassasiyeti
+Mouse camera	Fare Kamerası
+Mouse vertical	Dikey Fare
+Mouse horizontal	Yatay Fare
+Classic PC keys	Klasik PC Tuşları
+Mapping	Tuş Atama
+Button remapping	Tuşları Yeniden Ata
+Keyboard bindings	Klavye Atamaları
+Reset to defaults	Varsayılanlara Sıfırla
+None	Yok
+Camera shake	Kamera Sarsıntısı
+Camera shake strength	Kamera Sarsıntısı Gücü
+Shadows	Gölgeler
+Water reflections	Su Yansımaları
+Screen space	Ekran Alanı
+Light shafts	Işık Hüzmeleri
+Volumetric low	Düşük Hacimsel Efekt
+Volumetric high	Yüksek Hacimsel Efekt
+GI distance	Aydınlatma Mesafesi
+Near	Yakın
+Far	Uzak
+Sharpness	Keskinlik
+Texture pack	Doku Paketi
+Texture packs	Doku Paketleri
+Mods	Modlar
+Bonuses	Bonuslar
+Original game	Orijinal Oyun
+Original main menu	Orijinal Ana Menü
+Play PS2 cutscenes	PS2 Ara Sahnelerini Oynat
+PS2 cutscenes	PS2 Ara Sahneleri
+Restored PS2 cutscenes	Geri Yüklenen PS2 Ara Sahneleri
+Graphics API	Grafik API'si
+Auto	Otomatik
+Automatic	Otomatik
+Refresh rate	Yenileme Hızı
+Run benchmark	Performans Testini Başlat
+Benchmark results	Test Sonuçları
+Average FPS	Ortalama FPS
+Worst frame	En Yavaş Kare
+Frame time (ms)	Kare Süresi (ms)
+Copy results	Sonuçları Kopyala
+Recommended	Önerilen
+Advanced	Gelişmiş
+Cheat list	Hile Listesi
+All chapters	Tüm Bölümler
+All bonus content	Tüm Bonus İçerikler
+Fast healing (Jack)	Hızlı İyileşme (Jack)
+One hit kills (bullets)	Tek Mermiyle Öldür
+999 bullets	999 Mermi
+Unlimited spears	Sınırsız Mızrak
+Revolver	Altıpatlar
+Machine gun	Makineli Tüfek
+Shotgun	Pompalı Tüfek
+Sniper rifle	Keskin Nişancı Tüfeği
+Notifications	Bildirimler
+Volume	Ses Seviyesi
+Unlocked	Açıldı
+Locked	Kilitli
+Not unlocked yet	Henüz Açılmadı
+Launcher	Başlatıcı
+Version	Sürüm
+Version history	Sürüm Geçmişi
+Check for updates	Güncellemeleri Kontrol Et
+Check for updates now	Güncellemeleri Şimdi Kontrol Et
+What's new	Yenilikler
+Update available	Güncelleme Mevcut
+Update now	Şimdi Güncelle
+Later	Daha Sonra
+Updating	Güncelleniyor
+Update failed	Güncelleme Başarısız
+Downloading	İndiriliyor
+Download	İndir
+Downloads	İndirmeler
+Download failed	İndirme Başarısız
+Install	Kur
+Installing	Kuruluyor
+Installed	Kuruldu
+Not installed	Kurulu Değil
+Ready to play	Oynamaya Hazır
+Open game folder	Oyun Klasörünü Aç
+Open save folder	Kayıt Klasörünü Aç
+Open settings file	Ayar Dosyasını Aç
+Open folder	Klasörü Aç
+Files	Dosyalar
+Copy	Kopyala
+Details: {0}	Ayrıntılar: {0}
+Reset all settings	Tüm Ayarları Sıfırla
+Remove	Kaldır
+Remove texture pack	Doku Paketini Kaldır
+Choose folder	Klasör Seç
+Choose ZIP	ZIP Seç
+Waiting	Bekleniyor
+Starting	Başlatılıyor
+Try again	Tekrar Dene
+Pause	Duraklat
+Play now	Şimdi Oyna
+Stay here	Burada Kal
+Desktop	Masaüstü
+Join	Katıl
+Stable	Kararlı
+Beta	Beta
+Show it	Göster
+No thanks	Hayır, Teşekkürler
+At startup	Başlangıçta
+Startup movies	Başlangıç Videoları
+Menu sounds	Menü Sesleri
+Menu sound volume	Menü Ses Seviyesi
+Open in browser	Tarayıcıda Aç
+Preparing the shaders	Gölgelendiriciler Hazırlanıyor
+Preparing...	Hazırlanıyor...
+Checking...	Kontrol Ediliyor...
+Loading benchmark...	Performans Testi Yükleniyor...
+Warming up...	Isınıyor...
+Running benchmark...	Performans Testi Çalışıyor...
+Saving results...	Sonuçlar Kaydediliyor...
+Game	Oyun
+Setup	Kurulum
+Install game	Oyunu Kur
+Reinstall game	Oyunu Yeniden Kur
+Cancel install	Kurulumu İptal Et
+Select disc image	Disk Görüntüsünü Seç
+Disc image	Disk Görüntüsü
+Region	Bölge
+Console	Konsol
+Supported	Destekleniyor
+Supported disc	Desteklenen Disk
+Free space	Boş Alan
+Installed size	Kurulum Boyutu
+Unknown	Bilinmiyor
+Native AA	Doğal Kenar Yumuşatma
+Supersampling	Süper Örnekleme
+Supersample	Süper Örnekleme
+Inventory	Envanter
+Horizontal flip	Yatay Çevirme
+Aiming visor	Nişangâh
+Effect resolution	Efekt Çözünürlüğü
+Output	Çıkış Çözünürlüğü
+Checking	Kontrol Ediliyor
+Compare	Karşılaştır
+Preview	Ön İzleme
+Finish setup	Kurulumu Bitir
+Not now	Şimdi Değil
+Sunday	Pazar
+Monday	Pazartesi
+Tuesday	Salı
+Wednesday	Çarşamba
+Thursday	Perşembe
+Friday	Cuma
+Saturday	Cumartesi
+January	Ocak
+February	Şubat
+March	Mart
+April	Nisan
+May	Mayıs
+June	Haziran
+July	Temmuz
+August	Ağustos
+September	Eylül
+October	Ekim
+November	Kasım
+December	Aralık
+Skip all	Tümünü Atla
+Auto detect	Otomatik Algıla
+Next page	Sonraki Sayfa
+How it works	Nasıl Çalışır
+Manual download failed	Kılavuz indirilemedi
+Clear AMD shader cache	AMD Gölgelendirici Önbelleğini Temizle
+The game closed unexpectedly	Oyun beklenmedik şekilde kapandı
+Switched on	Etkin
+Texture pack mods	Doku Paketi Modları
+On GitHub	GitHub'da
+Bonus {0}	Bonus {0}
+PS2 movie folder	PS2 Video Klasörü
+Texture pack folder	Doku Paketi Klasörü
+1% low FPS	%1 En Düşük FPS
+Settings and hardware	Ayarlar ve Donanım
+Keys while playing	Oyun İçi Tuşlar
+Graphics panel	Grafik Paneli
+Leave the game and go back to the main menu?	Oyundan çıkıp ana menüye dönülsün mü?
+Save: {0}	Kayıt: {0}
+Chapter reached: {0}	Ulaşılan bölüm: {0}
+Continues at: {0}	Devam edilen bölüm: {0}
+Last saved: {0}	Son kayıt: {0}
+Started: {0}	Başlangıç: {0}
+Total of best scores: {0}	En iyi puanların toplamı: {0}
+Delete {0}?	{0} silinsin mi?
+Overwrite {0}?	{0} üzerine yazılsın mı?
+Name:	Ad:
+No score yet.	Henüz puan yok.
+Chapters {0} to {1}	{0}–{1}. Bölümler
+of {0}	/ {0}
+Today, {0}	Bugün, {0}
+Yesterday, {0}	Dün, {0}
+The story from the beginning.	Hikâyeyi baştan oyna.
+{0} of {1} slots used	{0} / {1} yuva dolu
+No saves yet.	Henüz kayıt yok.
+All {0} open	Tüm {0} bölüm açık
+Free slots	Boş Yuvalar
+No save yet.	Henüz kayıt yok.
+Default: {0}	Varsayılan: {0}
+Update to v{0}	v{0} Sürümüne Güncelle
+Installing {0}%	Kuruluyor %{0}
+Shader pack	Gölgelendirici Paketi
+PC port	PC Sürümü
+Your copy	Oyun Kopyanız
+Your copy of the game	Oyun Kopyanız
+{0} of {1} GB	{0} / {1} GB
+Reading the disc image	Disk Görüntüsü Okunuyor
+Preparing the launcher	Başlatıcı Hazırlanıyor
+Letterbox 16:9	Siyah Çerçeve 16:9
+Letterbox	Siyah Çerçeve
+Display {0}	Ekran {0}
+(main)	(ana)
+1 (recommended)	1 (önerilen)
+{0} FPS (settings file)	{0} FPS (ayar dosyası)
+Controller rumble.	Kumanda titreşimi.
+Nothing	Hiçbiri
+Press a key or mouse button	Bir tuşa veya fare düğmesine basın
+For {0}. Esc cancels.	{0} için. Esc iptal eder.
+D pad Up	Yön Tuşu Yukarı
+D pad Down	Yön Tuşu Aşağı
+D pad Left	Yön Tuşu Sol
+D pad Right	Yön Tuşu Sağ
+Left Stick Click	Sol Analoga Bas
+Right Stick Click	Sağ Analoga Bas
+Left Bumper	Sol Omuz Tuşu
+Right Bumper	Sağ Omuz Tuşu
+Left Trigger	Sol Tetik
+Right Trigger	Sağ Tetik
+A button	A Tuşu
+B button	B Tuşu
+X button	X Tuşu
+Y button	Y Tuşu
+Left trigger	Sol Tetik
+Right trigger	Sağ Tetik
+Left shoulder	Sol Omuz
+Right shoulder	Sağ Omuz
+Left stick up	Sol Analog Yukarı
+Left stick down	Sol Analog Aşağı
+Left stick left	Sol Analog Sol
+Left stick right	Sol Analog Sağ
+Left stick press	Sol Analoga Bas
+Right stick up	Sağ Analog Yukarı
+Right stick down	Sağ Analog Aşağı
+Right stick left	Sağ Analog Sol
+Right stick right	Sağ Analog Sağ
+Right stick press	Sağ Analoga Bas
+D pad up	Yön Tuşu Yukarı
+D pad down	Yön Tuşu Aşağı
+D pad left	Yön Tuşu Sol
+D pad right	Yön Tuşu Sağ
+Back button	Geri Tuşu
+Start button	Başlat Tuşu
+Guide button	Kılavuz Tuşu
+Code: {0}	Kod: {0}
+Sound to play	Çalınacak Ses
+Original chime	Orijinal Bildirim Sesi
+Open sounds folder	Ses Klasörünü Aç
+Test notification	Bildirimi Dene
+{0} of {1} unlocked	{0} / {1} açıldı
+Achievement {0}	Başarım {0}
+Welcome to Skull Island	Kafatası Adası'na Hoş Geldiniz
+King Kong PC port	King Kong PC Sürümü
+Project page	Proje Sayfası
+Show this launcher	Başlatıcıyı Göster
+Launcher art	Başlatıcı Görselleri
+Not taken yet	Henüz Alınmadı
+Reset {0}	{0} Sıfırla
+What's new in v{0}	v{0} Yenilikleri
+Every version	Tüm Sürümler
+Downloading {0}%	İndiriliyor %{0}
+Pack {0}	Paket {0}
+Not downloaded	İndirilmedi
+Can't install	Kurulamıyor
+The install was cancelled.	Kurulum iptal edildi.
+Install failed	Kurulum Başarısız
+Update	Güncelle
+Restarting	Yeniden Başlatılıyor
+Connecting	Bağlanıyor
+{0} of {1} MB	{0} / {1} MB
+Add to Steam	Steam'e Ekle
+Close Steam and add	Steam'i Kapat ve Ekle
+Adding to Steam	Steam'e Ekleniyor
+Added to Steam	Steam'e Eklendi
+Popup style	Bildirim Stili
+Change version	Sürümü Değiştir
+Switch back to stable?	Kararlı sürüme dönülsün mü?
+Switch to stable	Kararlı Sürüme Geç
+Switch to the beta?	Beta sürümüne geçilsin mi?
+I understand, switch to beta	Anladım, Betaya Geç
+Couldn't change version	Sürüm değiştirilemedi
+Join Discord	Discord'a Katıl
+Add King Kong to Steam	King Kong'u Steam'e Ekle
+Now showing {0}.	Şimdi {0} gösteriliyor.
+Online player count	Çevrimiçi Oyuncu Sayısı
+Online players	Çevrimiçi Oyuncular
+{0} online	{0} çevrimiçi
+{0} playing	{0} oynuyor
+Players online: {0}	Çevrimiçi oyuncular: {0}
+USA and Europe	ABD ve Avrupa
+Title ID	Oyun Kimliği
+Keep it on	Açık Bırak
+Switch it off	Kapat
+In your Steam library	Steam Kütüphanenizde
+Open Steam	Steam'i Aç
+Continue in the background	Arka Planda Devam Et
+Recompile shaders	Gölgelendiricileri Yeniden Derle
+Step {0} of {1}: {2}	Adım {0} / {1}: {2}
+Compiling the {0} shaders	{0} gölgelendiricileri derleniyor
+Preparing the {0} pipelines	{0} işlem hatları hazırlanıyor
+Strong	Güçlü
+Strong (recommended)	Güçlü (önerilen)
+Light (recommended)	Hafif (önerilen)
+Native (beta)	Doğal (beta)
+Discord status	Discord Durumu
+Renderer startup recovery	Grafik İşleyici Başlangıç Kurtarma
+Continue with safe renderer	Güvenli İşleyiciyle Devam Et
+Try native again	Doğal İşleyiciyi Tekrar Dene
+Copy diagnostics	Tanılama Bilgilerini Kopyala
+Saved crash reports	Kaydedilen Çökme Raporları
+HD texture pack	HD Doku Paketi
+Import texture pack ZIP	Doku Paketi ZIP Dosyasını İçe Aktar
+Remove HD texture pack	HD Doku Paketini Kaldır
+Remove PS2 cutscenes	PS2 Ara Sahnelerini Kaldır
+Removing	Kaldırılıyor
+Cancel download	İndirmeyi İptal Et
+Less than a minute left	Bir Dakikadan Az Kaldı
+About {0} min left	Yaklaşık {0} dakika kaldı
+Download HD texture pack	HD Doku Paketini İndir
+Download PS2 cutscenes	PS2 Ara Sahnelerini İndir
+Import ZIP	ZIP İçe Aktar
+Your texture pack ({0})	Doku Paketiniz ({0})
+Your own folder	Kendi Klasörünüz
+Restore the PS2 cutscenes?	PS2 ara sahneleri geri yüklensin mi?
+Yes, restore them	Evet, Geri Yükle
+Space needed	Gereken Alan
+Watch progress	İlerlemeyi İzle
+Run in background	Arka Planda Çalıştır
+Checking the download	İndirme Kontrol Ediliyor
+Unpacking the files	Dosyalar Açılıyor
+Stopped	Durduruldu
+Cancel the download?	İndirme iptal edilsin mi?
+Keep downloading	İndirmeye Devam Et
+Download cancelled.	İndirme iptal edildi.
+Keep it	Koru
+Texture pack installed	Doku Paketi Kuruldu
+HD texture pack installed	HD Doku Paketi Kuruldu
+PS2 cutscenes restored	PS2 Ara Sahneleri Geri Yüklendi
+Download interrupted	İndirme Kesildi
+Continue download	İndirmeye Devam Et
+Download check failed	İndirme Kontrolü Başarısız
+Download again	Yeniden İndir
+Not enough free space	Yeterli Boş Alan Yok
+Finishing	Tamamlanıyor
+Upscaling and sharpness	Ölçekleme ve Keskinlik
+Lighting and effects	Aydınlatma ve Efektler
+Match my screen ({0} FPS)	Ekranımla Eşleştir ({0} FPS)
+16x texture filtering	16x Doku Filtreleme
+Original look	Orijinal Görünüm
+Use recommended for my PC	Bilgisayarım İçin Önerileni Kullan
+Use recommended	Önerileni Kullan
+DirectX 12 (recommended)	DirectX 12 (önerilen)
+Vulkan (recommended)	Vulkan (önerilen)
+Also available	Ayrıca Kullanılabilir
+Not on this graphics card	Bu Ekran Kartında Yok
+Plain scaling	Basit Ölçekleme
+Graphics {0} of {1}	Grafikler {0} / {1}
+Choose your button prompts	Tuş Göstergelerini Seçin
+Now: {0}	Şimdi: {0}
+Automatic ({0})	Otomatik ({0})
+You're all set	Her Şey Hazır
+Join our Discord	Discord Sunucumuza Katıl
+New in this update	Bu Güncellemedeki Yenilikler
+Restored	Geri Yüklendi
+Finishing the update	Güncelleme Tamamlanıyor
+Reset achievements	Başarımları Sıfırla
+Muzzle flash light	Namlu Alevi Işığı
+Hands depth of field	Ellerde Alan Derinliği
+Skin shading	Cilt Gölgelendirmesi
+Parallax occlusion	Paralaks Gölgelendirme
+Play with a Steam friend	Steam Arkadaşınla Oyna
+Play by IP	IP ile Oyna
+Steam invites and friends	Steam Davetleri ve Arkadaşlar
+Host a Steam game	Steam Oyunu Kur
+Connect to Steam	Steam'e Bağlan
+Confirm	Onayla
+Delete	Sil
+Host a game	Oyun Kur
+Join a game	Oyuna Katıl
+Direct connection	Doğrudan Bağlantı
+Host by IP	IP ile Oyun Kur
+Join by IP	IP ile Katıl
+IP address	IP Adresi
+UDP port	UDP Portu
+Join code	Katılım Kodu
+Local IP	Yerel IP
+Together	Birlikte
+Co-op	Birlikte Oyun
+No saved game	Kayıtlı Oyun Yok
+Starting co-op...	Birlikte Oyun Başlatılıyor...
+Wrong join code	Yanlış Katılım Kodu
+Lobby is not compatible	Lobi Uyumlu Değil
+Social	Sosyal
+Invites	Davetler
+No invites	Davet Yok
+Accept invite	Daveti Kabul Et
+Decline invite	Daveti Reddet
+Lobby	Lobi
+Create lobby	Lobi Oluştur
+Leave lobby	Lobiden Ayrıl
+Invite friend	Arkadaş Davet Et
+Friends	Arkadaşlar
+Friend	Arkadaş
+Invite	Davet Et
+Host	Ev Sahibi
+You	Siz
+Ready	Hazır
+Not ready	Hazır Değil
+Start	Başlat
+Online	Çevrimiçi
+In game	Oyunda
+Away	Uzakta
+Busy	Meşgul
+Offline	Çevrimdışı
+Steam online	Steam Çevrimiçi
+Steam offline	Steam Çevrimdışı
+Connecting to Steam	Steam'e Bağlanıyor
+Steam connected	Steam Bağlandı
+Creating lobby	Lobi Oluşturuluyor
+Inviting...	Davet Ediliyor...
+Waiting for host	Ev Sahibi Bekleniyor
+Lobby ready	Lobi Hazır
+Your partner left	Ortağınız ayrıldı
+Steam overlay is unavailable	Steam Katmanı Kullanılamıyor
+Host or join	Kur veya Katıl
+What to play	Oyun Seçimi
+Steam friends	Steam Arkadaşları
+By IP	IP ile
+Steam invites	Steam Davetleri
+Friends playing now	Şu An Oynayan Arkadaşlar
+Playing King Kong	King Kong Oynuyor
+Players	Oyuncular
+Chapter or save	Bölüm veya Kayıt
+Invite a friend	Arkadaş Davet Et
+Joining the lobby	Lobiye Katılınıyor
+Connecting to the host	Ev Sahibine Bağlanılıyor
+Choose a chapter or save	Bölüm veya Kayıt Seç
+{0} is ready	{0} hazır
+Waiting for {0} to start	{0} başlaması bekleniyor
+Choose a chapter	Bölüm Seç
+Choose one of your saves	Kayıtlarından Birini Seç
+Not entered yet	Henüz Girilmedi
+Not chosen yet	Henüz Seçilmedi
+Connecting to {0}	{0} ile bağlantı kuruluyor
+Try again (A)	Tekrar Dene (A)
+Back to menu (B)	Menüye Dön (B)
+Play the story with a friend	Hikâyeyi Arkadaşınla Oyna
+Steam invite	Steam Daveti
+Rejoin your last game	Son Oyununa Yeniden Katıl
+Rejoin	Yeniden Katıl
+How co-op works	Birlikte Oyun Nasıl Çalışır
+Good to know	Bilmen Gerekenler
+Progress:	İlerleme:
+Talking:	Konuşan:
+Play together	Birlikte Oyna
+Change chapter	Bölümü Değiştir
+Invite a Steam friend	Steam Arkadaşını Davet Et
+Host with a code	Kodla Oyun Kur
+Code (6 characters)	Kod (6 karakter)
+Port	Port
+Join a friend's game	Arkadaşının Oyununa Katıl
+Accept	Kabul Et
+Decline	Reddet
+{0} more invites	{0} davet daha
+Not hosting	Oyun Kurmuyor
+Join with a code	Kodla Katıl
+Host's IP address	Ev Sahibinin IP Adresi
+Join game	Oyuna Katıl
+Invite with Steam	Steam ile Davet Et
+Partner	Ortak
+Not ready yet	Henüz Hazır Değil
+You are ready	Hazırsınız
+Start game	Oyunu Başlat
+Both players are ready	İki Oyuncu da Hazır
+Press Ready first	Önce Hazır'a Basın
+Direct IP lobby	Doğrudan IP Lobisi
+Direct IP	Doğrudan IP
+Steam is unavailable	Steam Kullanılamıyor
+Steam not connected	Steam Bağlı Değil
+Early access	Erken Erişim
+Known issues	Bilinen Sorunlar
+Report a bug	Hata Bildir
+Open logs folder	Günlük Klasörünü Aç
+Back to main menu	Ana Menüye Dön
+Continue ({0})	Devam Et ({0})
+1 invite	1 Davet
+{0} invites	{0} Davet
+Switch	Değiştir
+Chapter {0}	Bölüm {0}
+Your PC may run slower until this finishes.	Bu işlem tamamlanana kadar bilgisayarınız yavaşlayabilir.
+Upscaler credits	Ölçekleyici Geliştiricileri
+The Workshop is on the main menu.	Atölye ana menüdedir.
+The game's Xbox 360 manual, page by page.	Oyunun Xbox 360 kullanım kılavuzunu sayfa sayfa inceleyin.
+Game saved at your last checkpoint.	Oyun son kontrol noktasında kaydedildi.
+Every bonus is unlocked.	Tüm bonuslar açıldı.
+Other TRG projects and games	Diğer TRG Projeleri ve Oyunları
+{0} projects	{0} proje
+Show the game's aiming visor.	Oyunun nişangâhını göster.
+Show the game's inventory indicators.	Oyunun envanter göstergelerini göster.
+Play this bonus, then return to Extras.	Bu bonusu oynatır, ardından Ekstralar menüsüne döner.
+Choose the folder containing BK_xxxx.mp4.	BK_xxxx.mp4 dosyalarının bulunduğu klasörü seçin.
+Could not save benchmark results.	Test sonuçları kaydedilemedi.
+Put these settings back to their defaults.	Bu ayarları varsayılan değerlerine döndür.
+Put these settings back to their defaults?	Bu ayarlar varsayılan değerlerine döndürülsün mü?
+No game profile is available yet.	Henüz oyun profili bulunmuyor.
+Continue this save where you left it.	Bu kayda kaldığınız yerden devam edin.
+{0} is deleted. A copy is in save-backups.	{0} silindi. Bir kopyası kayıt yedeklerinde.
+Starts with the save {0}.	{0} kaydıyla başlar.
+{0} of {1}	{0} / {1}
+A new one is made	Yeni bir tane oluşturulur
+and	ve
+Only used in windowed mode.	Yalnızca pencere modunda kullanılır.
+Draws {0} for your {1} screen.	{1} ekranınız için {0} çözünürlükte çizer.
+Draws {0} for your {1} window.	{1} pencereniz için {0} çözünürlükte çizer.
+Same as {0} here.	Burada {0} ile aynı.
+Invert the left stick's axes.	Sol analogun eksenlerini ters çevirir.
+Switch Vibration on to set its strength.	Gücünü ayarlamak için titreşimi açın.
+Used when Input is Keyboard & mouse.	Girdi Klavye ve Fare olduğunda kullanılır.
+Buttons reset to the defaults.	Tuşlar varsayılan ayarlara sıfırlandı.
+What pressing {0} does in the game.	Oyunda {0} tuşuna basıldığında yapılan işlem.
+Every key back to its default.	Tüm tuşları varsayılanlarına döndürür.
+Keys reset to the defaults.	Tuşlar varsayılan değerlerine döndürüldü.
+In play: Jack takes aim (raises his gun).	Oyunda: Jack nişan alır (silahını kaldırır).
+Not used in play.	Oyun sırasında kullanılmaz.
+In play: Jack reloads.	Oyunda: Jack şarjör değiştirir.
+Moves Jack and Kong.	Jack ve Kong'u hareket ettirir.
+In play: Jack crouches.	Oyunda: Jack çömelir.
+Turns the camera when Mouse camera is off.	Fare kamerası kapalıyken kamerayı döndürür.
+In play: Jack zooms in.	Oyunda: Jack yakınlaştırır.
+Moves around the game's menus.	Oyun menülerinde gezinir.
+Opens the pause menu.	Duraklatma menüsünü açar.
+One of the game's own cheats.	Oyunun kendi hilelerinden biri.
+Switch Cheats on to use it.	Kullanmak için Hileler seçeneğini açın.
+The sound that plays with each popup.	Her bildirimde çalınacak ses.
+Switch Sound on to choose it.	Seçmek için ses seçeneğini açın.
+Where your own .wav sounds go.	Kendi .wav seslerinizin bulunduğu konum.
+Shows a sample notification right now.	Şimdi örnek bir bildirim gösterir.
+Start the game once to see them	Görmek için oyunu bir kez başlatın
+Install the game to see its achievements	Başarımları görmek için oyunu kurun
+{0} Gamerscore	{0} Oyuncu Puanı
+Title {0}, v{1}	Oyun {0}, v{1}
+Select to try again.	Tekrar denemek için seçin.
+Select to download it now.	Şimdi indirmek için seçin.
+Your saves, achievements and caches.	Kayıtlarınız, başarımlarınız ve önbellekleriniz.
+Where the game is installed.	Oyunun kurulu olduğu konum.
+Every launcher setting, as plain text.	Tüm başlatıcı ayarlarını düz metin olarak gösterir.
+From your game files	Oyun dosyalarınızdan
+{0} settings are back to their defaults.	{0} ayarı varsayılan değerlerine döndü.
+Every setting is back to its default.	Tüm ayarlar varsayılan değerlerine döndü.
+You have the newest version (v{0}).	En güncel sürüm sizde (v{0}).
+Checking for a newer pack	Yeni paket kontrol ediliyor
+That file is not an Xbox 360 disc image.	Bu dosya Xbox 360 disk görüntüsü değil.
+Checking for updates	Güncellemeler Kontrol Ediliyor
+How loud the launcher's music is.	Başlatıcı müziğinin ses seviyesi.
+Switch Music on to set its volume.	Ses seviyesini ayarlamak için müziği açın.
+Downloading the artwork from SteamGridDB	Görseller SteamGridDB'den indiriliyor
+Waiting for Steam to close	Steam'in kapanması bekleniyor
+Adding King Kong to your library	King Kong kütüphanenize ekleniyor
+Opening Steam again	Steam yeniden açılıyor
+Steam is opening again.	Steam yeniden açılıyor.
+The port's own file wasn't found.	PC sürümünün dosyası bulunamadı.
+How loud the launcher's menu sounds are.	Başlatıcı menü seslerinin seviyesi.
+Switch Menu sounds on to set their volume.	Ses seviyesini ayarlamak için menü seslerini açın.
+Looking for the newest beta...	En yeni beta sürümü aranıyor...
+Looking for the newest stable version...	En yeni kararlı sürüm aranıyor...
+Could not check for updates.	Güncellemeler kontrol edilemedi.
+Nothing was changed.	Değişiklik yapılmadı.
+Join King Kong Recompiled's Discord	King Kong Recompiled Discord Sunucusuna Katıl
+Opens in your browser.	Tarayıcınızda açılır.
+{0} online now, {1} of them playing.	Şu an {0} çevrimiçi, {1} oyuncu oynuyor.
+About 6.3 GB	Yaklaşık 6,3 GB
+The shaders are being prepared right now.	Gölgelendiriciler şu anda hazırlanıyor.
+Updated to v{0}: preparing the shaders	v{0} sürümüne güncellendi: gölgelendiriciler hazırlanıyor
+{0} (not on this display)	{0} (bu ekranda yok)
+The game will be shown at {0}.	Oyun {0} çözünürlükte gösterilecek.
+Draws {0} for a {1} picture.	{1} görüntü için {0} çözünürlükte çizer.
+Diagnostics copied to the clipboard.	Tanılama bilgileri panoya kopyalandı.
+Paused. Select to continue the download.	Duraklatıldı. İndirmeye devam etmek için seçin.
+Checking the download.	İndirme kontrol ediliyor.
+Removing.	Kaldırılıyor.
+A download or install is running.	Bir indirme veya kurulum devam ediyor.
+Wait until it has finished.	Tamamlanmasını bekleyin.
+Not installed.	Kurulu değil.
+The download is not usable.	İndirilen dosya kullanılamıyor.
+It is not a ZIP file.	Bu bir ZIP dosyası değil.
+It has no pack.txt.	pack.txt dosyası bulunmuyor.
+It has more than one pack.txt.	Birden fazla pack.txt dosyası var.
+The pack folder has folders inside it.	Paket klasörü alt klasörler içeriyor.
+A file in it is too large.	İçindeki bir dosya çok büyük.
+A file listed in its pack.txt is missing.	pack.txt içinde listelenen bir dosya eksik.
+It has no cutscene files.	Ara sahne dosyaları bulunmuyor.
+Removed.	Kaldırıldı.
+I already have a texture pack	Zaten Bir Doku Paketim Var
+{0} GB while it installs	Kurulum sırasında {0} GB
+Installing your texture pack	Doku paketiniz kuruluyor
+Downloading the HD texture pack	HD doku paketi indiriliyor
+Downloading the PS2 cutscenes	PS2 ara sahneleri indiriliyor
+Waiting for the other download to finish	Diğer indirmenin tamamlanması bekleniyor
+Paused at {0} of {1} GB	{0} / {1} GB'da duraklatıldı
+Remove the texture pack?	Doku paketi kaldırılsın mı?
+Remove the PS2 cutscenes?	PS2 ara sahneleri kaldırılsın mı?
+Texture pack not installed	Doku Paketi Kurulu Değil
+Notify me when downloads finish	İndirmeler bitince bana bildir
+Your download will pause while you play	Oynarken indirmeniz duraklatılacak
+Pausing the download	İndirme duraklatılıyor
+The game starts in a moment.	Oyun birazdan başlıyor.
+Finishing the install	Kurulum tamamlanıyor
+You can change this any time in Settings.	Bunu istediğiniz zaman Ayarlardan değiştirebilirsiniz.
+The game is drawn at up to this size.	Oyun en fazla bu çözünürlükte çizilir.
+The size of the game's window.	Oyun penceresinin boyutu.
+{0} to {1}	{0} – {1}
+Makes fine detail crisper.	İnce ayrıntıları daha keskin gösterir.
+Finishes the graphics setup.	Grafik kurulumunu tamamlar.
+The next page.	Sonraki sayfa.
+The page before.	Önceki sayfa.
+Needed for AMD FSR 4	AMD FSR 4 için gerekli
+Also works well, and AMD FSR 4 needs it.	AMD FSR 4 için gereklidir ve iyi çalışır.
+If DirectX 12 has problems	DirectX 12 sorun çıkarırsa
+Nothing to compare	Karşılaştırılacak bir şey yok
+Comparison picture not included	Karşılaştırma görüntüsü dâhil değil
+Applies when the game starts.	Oyun başladığında uygulanır.
+Press {0} to select and {1} to go back.	Seçmek için {0}, geri dönmek için {1} tuşuna basın.
+Always shows the {0} buttons.	Her zaman {0} tuşlarını gösterir.
+King Kong is in your Steam library.	King Kong Steam kütüphanenizde.
+Checking for Steam...	Steam kontrol ediliyor...
+Steam was not found on this PC.	Bu bilgisayarda Steam bulunamadı.
+Installed: your texture pack ({0})	Kurulu: doku paketiniz ({0})
+You use a texture pack folder of your own.	Kendi doku paketi klasörünüzü kullanıyorsunuz.
+I already have one	Zaten Bir Tane Var
+See the new graphics options	Yeni Grafik Seçeneklerini Gör
+Back to New in this update.	Bu güncellemedeki yeniliklere dön.
+{0} is down	{0} erişilemiyor
+{0} is back	{0} tekrar erişilebilir
+Installing the files.	Dosyalar kuruluyor.
+Could not unpack the update.	Güncelleme dosyaları açılamadı.
+King Kong Remastered update	King Kong Remastered Güncellemesi
+The King Kong Remastered update is out	King Kong Remastered güncellemesi yayımlandı
+{0} is out	{0} yayımlandı
+{0} {1} {2}, {3} UK time	{0} {1} {2}, Birleşik Krallık saati {3}
+({0} your time)	({0} yerel saatiniz)
+Join the Discord	Discord'a Katıl
+Every achievement is locked again.	Tüm başarımlar yeniden kilitlendi.
+No achievement is unlocked yet.	Henüz başarım açılmadı.
+Press F8 while you play to change graphics settings live.	Oyun sırasında grafik ayarlarını anlık değiştirmek için F8'e basın.
+Press F2 while you play to show the frame rate. Press it again for more details.	Oynarken kare hızını görmek için F2'ye basın. Ayrıntılar için tekrar basın.
+Photo mode is in the pause menu: the game stops, and you can move the camera and save a picture.	Fotoğraf modu duraklatma menüsündedir. Oyun durur, kamerayı hareket ettirip fotoğraf kaydedebilirsiniz.
+Load last checkpoint in the pause menu takes you back to your last checkpoint.	Duraklatma menüsündeki Son Kontrol Noktasını Yükle seçeneği son kontrol noktasına döndürür.
+Show the game's dialogue subtitles. Applies during play and to every save.	Oyun diyaloglarının altyazılarını gösterir. Oyun sırasında ve tüm kayıtlarda geçerlidir.
+How loud all game audio is. Applies during play and to every save.	Tüm oyun seslerinin seviyesi. Oyun sırasında ve tüm kayıtlarda geçerlidir.
+How loud the characters' voices are. Applies during play and to every save.	Karakter konuşmalarının ses seviyesi. Oyun sırasında ve tüm kayıtlarda geçerlidir.
+How loud the game's music is. Applies during play and to every save.	Oyun müziğinin ses seviyesi. Oyun sırasında ve tüm kayıtlarda geçerlidir.
+How loud the game's sound effects are. Applies during play and to every save.	Oyun ses efektlerinin seviyesi. Oyun sırasında ve tüm kayıtlarda geçerlidir.
+The game's language, where the game includes it.	Oyunun desteklediği dil.
+How dark the shading gets. 1 is recommended.	Gölgelendirmenin ne kadar koyu olacağını belirler. 1 önerilir.
+Smooths jagged edges after the frame is drawn.	Kare çizildikten sonra tırtıklı kenarları yumuşatır.
+Keeps the ground and distant textures sharp at steep angles.	Zemin ve uzak dokuları eğik açılarda keskin tutar.
+Shows the game's frame rate in the corner. F2 toggles it while playing.	Köşede oyun kare hızını gösterir. Oynarken F2 ile açılıp kapatılır.
+The Ubisoft, Universal and WingNut movies before the title screen. Story movies still play.	Başlık ekranından önceki Ubisoft, Universal ve WingNut videoları. Hikâye videoları oynatılmaya devam eder.
+Which controller's buttons the game shows in menus and hints.	Oyun menülerinde ve ipuçlarında hangi kumandanın tuşlarının gösterileceğini belirler.
+How fast the right stick turns the camera and moves your aim.	Sağ analogun kamerayı ve nişanı ne kadar hızlı hareket ettireceğini belirler.
+Which way the camera turns when you push the right stick left or right.	Sağ analog sola veya sağa itildiğinde kameranın döneceği yön.
+Which way the right stick moves the camera up and down.	Sağ analogun kamerayı yukarı ve aşağı hareket ettirme yönü.
+Ignores small stick movements. Raise it if the camera or cursor drifts.	Küçük analog hareketlerini yok sayar. Kamera veya imleç kendiliğinden hareket ediyorsa artırın.
+Turn the camera with the mouse. Off, it turns with the keys bound to the right stick.	Kamerayı fareyle döndürür. Kapalıyken sağ analoğa atanan tuşlar kullanılır.
+Which way moving the mouse up and down moves the camera.	Fare yukarı veya aşağı hareket ettiğinde kameranın hareket yönü.
+Which way moving the mouse left and right turns the camera.	Fare sola veya sağa hareket ettiğinde kameranın dönüş yönü.
+Switch Classic PC keys off to choose your own keys.	Kendi tuşlarınızı seçmek için Klasik PC Tuşlarını kapatın.
+Choose what each controller button does in the game.	Her kumanda tuşunun oyunda ne yapacağını seçin.
+Every button back to doing what it does on the Xbox 360.	Tüm tuşları Xbox 360 varsayılan işlevlerine döndürür.
+Select, then press the key or mouse button to use. Esc cancels.	Seçin, ardından kullanmak istediğiniz tuşa veya fare düğmesine basın. Esc iptal eder.
+A popup when you unlock an achievement in game.	Oyunda bir başarım açtığınızda bildirim gösterir.
+How loud the sound is. It plays as you change it.	Ses seviyesini belirler. Değiştirirken ses çalınır.
+Notifications are off; switch them on to see the test.	Bildirimler kapalı. Testi görmek için açın.
+What each version of the port added, newest first.	Her sürümün yenilikleri, en yeniden başlayarak.
+The port's GitHub page: releases, issues and the source code.	PC sürümünün GitHub sayfası: sürümler, sorunlar ve kaynak kodu.
+Off starts the game directly. Hold Shift while starting to bring the launcher back.	Kapalıysa oyun doğrudan başlar. Başlangıçta Shift tuşunu basılı tutarak başlatıcıyı açın.
+Looks for a newer version of the port right now.	Şimdi yeni sürüm olup olmadığını kontrol eder.
+Select to take it from the game files again.	Oyun dosyalarından yeniden almak için seçin.
+Put every setting on every page back to its default.	Her sayfadaki tüm ayarları varsayılanlarına döndürür.
+Close the launcher without starting the game?	Oyun başlatılmadan başlatıcı kapatılsın mı?
+Put the {0} settings back to their defaults? Settings on the other pages stay as they are.	{0} ayarları varsayılan değerlerine döndürülsün mü? Diğer sayfalardaki ayarlar korunur.
+Put every setting on every page back to its default?	Tüm sayfalardaki ayarlar varsayılan değerlerine döndürülsün mü?
+That disc is title {0}, not King Kong ({1}).	Diskin oyun kimliği {0}. King Kong için gereken kimlik {1}.
+Extraction finished but default.xex is missing.	Ayıklama tamamlandı ancak default.xex dosyası eksik.
+The newest shader pack is still downloading. The game starts as soon as it's done.	En yeni gölgelendirici paketi indiriliyor. Bitince oyun başlar.
+Brightness	Parlaklık
+Gamma	Gama
+Menu music	Menü Müziği
+Menu music volume	Menü Müziği Ses Seviyesi
+Performance impact: None	Performans etkisi: Yok
+Performance impact: Low	Performans etkisi: Düşük
+Performance impact: Medium	Performans etkisi: Orta
+Performance impact: High	Performans etkisi: Yüksek
+Changes at once	Anında uygulanır
+Changes on restart	Yeniden başlatınca uygulanır
+Texture packs in the Workshop	Atölyedeki Doku Paketleri
+Open Workshop	Atölyeyi Aç
+Download the HD and UHD texture packs, import your own from a ZIP file, see what each one is and remove the ones you no longer want.	HD ve UHD doku paketlerini indirin, kendi ZIP paketinizi içe aktarın, paketleri inceleyin ve istemediklerinizi kaldırın.
+Rebuild shaders	Gölgelendiricileri Yeniden Oluştur
+Damn it, I paid for the full CPU	İşlemcinin Tamamını Kullan
+Removes the CPU limit while shaders are prepared. They finish faster, but your PC may slow down until they are done. The limit is there for a reason: turning this on may cause a crash.	Gölgelendiriciler hazırlanırken işlemci sınırını kaldırır. İşlem daha hızlı tamamlanabilir ancak bilgisayarınız yavaşlayabilir. Bu seçeneği açmak çökmeye neden olabilir.
+Screen	Ekran
+Renderer	Grafik İşleyici
+Camera	Kamera
+Subtitles and language	Altyazılar ve Dil
+Cutscenes	Ara Sahneler
+Diagnostics	Tanılama
+Upscaling	Ölçekleme
+Lighting	Aydınlatma
+Overlay	Ekran Göstergesi
+Performance metrics	Performans Göstergeleri
+Switch Menu music on to set its volume.	Ses seviyesini ayarlamak için menü müziğini açın.
+Rebuild	Yeniden Oluştur
+Rebuilding the shaders	Gölgelendiriciler Yeniden Oluşturuluyor
+The shaders are ready.	Gölgelendiriciler hazır.
+Preparing shaders	Gölgelendiriciler Hazırlanıyor
+Preparing {0}%	Hazırlanıyor %{0}
+Not prepared	Hazırlanmadı
+Not prepared (see the log)	Hazırlanmadı (günlüğü inceleyin)
+VSync	Dikey Eşitleme
+Performance impact: Varies	Performans etkisi: Değişken
+VRAM: None	Video belleği: Yok
+VRAM: Low	Video belleği: Düşük
+VRAM: Medium	Video belleği: Orta
+VRAM: High	Video belleği: Yüksek
+VRAM: Varies	Video belleği: Değişken
+Applies when the game starts	Oyun başladığında uygulanır
+Change from the main menu	Ana menüden değiştirilebilir
+Applies the next time you start the game	Bir sonraki oyun başlangıcında uygulanır
+Which display the game opens on.	Oyunun hangi ekranda açılacağını belirler.
+Makes each frame wait for your screen's next refresh.	Her kareyi ekranın bir sonraki yenilemesiyle eşitler.
+Always asks for HDR. Windows HDR must be on too.	Her zaman HDR kullanmayı dener. Windows HDR ayarı da açık olmalıdır.
+Always SDR, as on the Xbox 360.	Her zaman Xbox 360'taki gibi SDR kullanır.
+Plays in a window on your desktop.	Masaüstünde bir pencere içinde oynatır.
+Fills the screen and stretches the picture to fit.	Görüntüyü esneterek ekrana sığdırır.
+No tearing, with a little more input delay.	Ekran yırtılmasını önler ancak giriş gecikmesini biraz artırır.
+Twice as smooth. Needs about twice the work from your PC.	İki kat daha akıcıdır. Bilgisayarınızdan yaklaşık iki kat işlem gücü gerektirir.
+Nothing over the game.	Oyun üzerinde gösterge gösterilmez.
+The frame rate and the frame time.	Kare hızı ve kare süresi.
+How the renderer talks to your graphics card.	Grafik işleyicinin ekran kartıyla nasıl iletişim kurduğunu belirler.
+How many samples the shading uses.	Gölgelendirmede kullanılacak örnek sayısını belirler.
+How far from the camera bounced light is worked out.	Yansıyan ışığın kameradan ne kadar uzağa hesaplanacağını belirler.
+How sharp and detailed the game's shadows are.	Oyun gölgelerinin keskinliğini ve ayrıntısını belirler.
+How the water reflects its surroundings.	Suyun çevresini nasıl yansıtacağını belirler.
+The haze over far away scenery.	Uzak manzaralardaki sis.
+Quality upscaling and medium global illumination.	Kaliteli ölçekleme ve orta düzey küresel aydınlatma.
+Your own mix of the settings below.	Aşağıdaki ayarlardan oluşan özel yapılandırmanız.
+Uses Vulkan.	Vulkan kullanır.
+Works on every graphics card the game supports.	Oyunun desteklediği tüm ekran kartlarında çalışır.
+Needed for AMD FSR 4. Try it if Vulkan gives you problems.	AMD FSR 4 için gereklidir. Vulkan sorun çıkarırsa deneyin.
+Plain smooth scaling. No extra cost.	Basit, yumuşak ölçekleme. Ek performans maliyeti yoktur.
+Scales and sharpens. Light, on any graphics card.	Ölçekler ve keskinleştirir. Tüm ekran kartlarında düşük maliyetlidir.
+Like FSR 1, from NVIDIA. Light, on any graphics card.	NVIDIA'nın FSR 1 benzeri çözümü. Tüm ekran kartlarında düşük maliyetlidir.
+The steadiest, sharpest picture on NVIDIA RTX cards.	NVIDIA RTX kartlarında en kararlı ve keskin görüntü.
+AMD's best, for Radeon RX 9000 cards with DirectX 12.	DirectX 12 ile Radeon RX 9000 kartları için AMD'nin en kaliteli çözümü.
+Runs on any card and costs the least of the four.	Tüm kartlarda çalışır ve dört seçenek içinde en düşük işlem maliyetine sahiptir.
+Draws about 60% of the width and height.	Genişlik ve yüksekliğin yaklaşık %60'ında çizer.
+Draws at your screen's size and only sharpens.	Ekran çözünürlüğünde çizer ve yalnızca keskinleştirir.
+Fewer pixels, a little softer, faster.	Daha az piksel, biraz daha yumuşak görüntü ve daha yüksek hız.
+Fewer pixels again.	Daha da az piksel.
+The fewest pixels and the fastest.	En az piksel ve en yüksek hız.
+Matches your screen. The sharpest.	Ekranınızla eşleşir. En keskin görüntüyü sağlar.
+About half the width and height.	Genişliğin ve yüksekliğin yaklaşık yarısı.
+The fewest pixels, for slow PCs.	Düşük performanslı bilgisayarlar için en az piksel.
+Pick an exact Internal resolution below.	Aşağıdan kesin bir dahili çözünürlük seçin.
+The sharpest, with jagged edges.	En keskin görüntü ancak tırtıklı kenarlar oluşabilir.
+Very light. Softens edges and a little fine detail.	Düşük maliyetli. Kenarları ve bazı ince ayrıntıları yumuşatır.
+Cleaner edges with less blur, at a slightly higher cost.	Biraz daha yüksek maliyetle daha temiz ve daha az bulanık kenarlar.
+No sharpening pass.	Keskinleştirme uygulanmaz.
+A light touch, good with DLSS or XeSS.	Hafif keskinleştirme. DLSS veya XeSS ile uyumludur.
+Crisper textures.	Daha keskin dokular.
+The strongest. Edges can look harsh.	En güçlü keskinleştirme. Kenarlar sert görünebilir.
+What the game asks for, as on the Xbox 360.	Xbox 360'ta olduğu gibi oyunun istediği ayarı kullanır.
+Blurry at an angle.	Eğik açılarda bulanık görünür.
+A little sharper.	Biraz daha keskin.
+The sharpest. Costs very little on today's graphics cards.	En keskin görüntü. Güncel ekran kartlarında maliyeti çok düşüktür.
+The game's own shading.	Oyunun orijinal gölgelendirmesi.
+Soft contact shadows everywhere.	Her yerde yumuşak temas gölgeleri.
+Subtle, close to the corners.	Köşelere yakın, hafif gölgelendirme.
+Between the two.	İki ayarın arası.
+Deeper and wider shading.	Daha derin ve geniş gölgelendirme.
+More samples reduce grain on hands and flat surfaces.	Daha fazla örnek, ellerde ve düz yüzeylerdeki grenlenmeyi azaltır.
+The fewest samples. A little grainy.	En az örnek. Biraz grenli görünür.
+The usual sample count.	Standart örnek sayısı.
+The smoothest. Costs more GPU time.	En pürüzsüz sonuç. Daha fazla GPU süresi gerektirir.
+The game's own flat light in the shade.	Oyunun gölgelerdeki orijinal düz aydınlatması.
+Light reaches about 3 m. The lightest.	Işık yaklaşık 3 m uzağa ulaşır. En düşük maliyet.
+Reaches about 8 m with a finer blur. The heaviest.	Daha ince yumuşatmayla yaklaşık 8 m uzağa ulaşır. En yüksek maliyet.
+16 m. Saves the most GPU time.	16 m. En fazla GPU süresi tasarrufu sağlar.
+32 m.	32 m.
+64 m. Bounced light across most of a scene.	64 m. Sahnenin büyük bölümünde yansıyan ışık hesaplanır.
+The game's blocky shadows.	Oyunun orijinal bloklu gölgeleri.
+Twice the detail, with soft edges.	Yumuşak kenarlarla iki kat ayrıntı.
+The game's own reflection.	Oyunun orijinal yansımaları.
+Rocks, trees and the ship on screen mirror in the water.	Ekrandaki kayalar, ağaçlar ve gemi suya yansır.
+The game's own light beams only.	Yalnızca oyunun orijinal ışık hüzmeleri.
+Soft shafts of sunlight. The lightest.	Yumuşak güneş ışınları. En düşük maliyet.
+Finer shafts, with twice the samples.	İki kat örnekle daha ayrıntılı ışık hüzmeleri.
+Every frame stays sharp.	Her kare keskin kalır.
+The game's own blur, as on the Xbox 360.	Xbox 360'taki gibi oyunun orijinal bulanıklığı.
+Keeps those levels sharp.	Bu bölümleri keskin tutar.
+The original look.	Orijinal görünüm.
+The game's own haze.	Oyunun orijinal sis efekti.
+Mirrors the whole picture from left to right.	Görüntünün tamamını yatay olarak çevirir.
+The game's own sizes. Blockier glows on big screens.	Oyunun orijinal çözünürlükleri. Büyük ekranlarda parlama efektleri daha bloklu görünebilir.
+Matched to your resolution.	Çözünürlüğünüzle eşleştirilir.
+The logo movies play before the title screen.	Logo videoları başlık ekranından önce oynatılır.
+Straight to the title screen.	Doğrudan başlık ekranına geçer.
+Artbook	Sanat Kitabı
+Bonus disc	Bonus Disk
+{0} paintings	{0} çizim
+Concept paintings by Weta from the game's bonus disc. Look at them up close and save them to your PC.	Oyunun bonus diskindeki Weta konsept çizimleri. Yakından inceleyin ve bilgisayarınıza kaydedin.
+Artbook download failed	Sanat Kitabı İndirilemedi
+The artbook could not be downloaded from archive.org after several tries. You can try again now, or later in Play > Extras > Artbook.	Sanat kitabı birkaç denemeye rağmen archive.org'dan indirilemedi. Şimdi veya daha sonra Oyna > Ekstralar > Sanat Kitabı bölümünden yeniden deneyebilirsiniz.
+Zoom {0}	Yakınlaştırma {0}
+Already saved in {0}	Zaten {0} konumuna kaydedilmiş
+Saved to {0}	{0} konumuna kaydedildi
+Could not save the picture to {0}.	Görsel {0} konumuna kaydedilemedi.
+The artbook is still downloading	Sanat Kitabı Hâlâ İndiriliyor
+The artbook is not downloaded yet	Sanat Kitabı Henüz İndirilmedi
+The paintings come from the game's PS2 bonus disc, which the launcher downloads from archive.org ({0} MB). Only the pictures are kept.	Çizimler oyunun PS2 bonus diskindendir. Başlatıcı diski archive.org'dan indirir ({0} MB). Yalnızca görseller saklanır.
+Waiting for another download to finish.	Başka bir indirmenin bitmesi bekleniyor.
+Starting the download	İndirme Başlatılıyor
+Preparing the pictures	Görseller Hazırlanıyor
+The download did not finish. Check your internet connection, then try again.	İndirme tamamlanmadı. İnternet bağlantınızı kontrol edip yeniden deneyin.
+Download now	Şimdi İndir
+Fit to screen	Ekrana Sığdır
+Zoom in	Yakınlaştır
+Zoom out	Uzaklaştır
+Save to PC	Bilgisayara Kaydet
+View	Görüntüle
+User manual	Kullanım Kılavuzu
+Page {0}	Sayfa {0}
+The manual cannot be shown	Kılavuz Görüntülenemiyor
+The manual is still downloading	Kılavuz Hâlâ İndiriliyor
+The manual is not downloaded yet	Kılavuz Henüz İndirilmedi
+The PDF reader that comes with the game (pdfium) is missing or could not open the manual. Installing the game again brings it back.	Oyunun PDF okuyucusu (pdfium) eksik veya kılavuzu açamadı. Oyunu yeniden kurmak okuyucuyu geri getirir.
+The game's Xbox 360 manual, which the launcher downloads from oldgamesdownload.com ({0} MB).	Başlatıcının oldgamesdownload.com üzerinden indirdiği Xbox 360 kullanım kılavuzu ({0} MB).
+Preparing the manual	Kılavuz Hazırlanıyor
+The game's own main menu, as it was on the Xbox 360. You can start a game from it.	Oyunun Xbox 360'taki orijinal ana menüsü. Buradan oyun başlatabilirsiniz.
+To come back here, start a game from the original main menu, then pause and quit.	Buraya geri dönmek için orijinal ana menüden oyunu başlatıp duraklatın ve çıkın.
+The user manual could not be downloaded after several tries. You can try again now, or later in Play > Extras > User manual.	Kılavuz birkaç denemeye rağmen indirilemedi. Şimdi veya Oyna > Ekstralar > Kullanım Kılavuzu bölümünden yeniden deneyebilirsiniz.
+Every bonus is unlocked in Play > Extras, with the artbook from the PS2 bonus disc.	Oyna > Ekstralar bölümündeki bütün bonuslar ve PS2 bonus diskindeki sanat kitabı açık.
+An original bonus video mode, unlocked in Extras.	Ekstralar bölümünde açılan orijinal bir görüntü bonusu.
+Trailer	Fragman
+Credits	Jenerik
+Weta artworks: Environments Part 1	Weta Çizimleri: Ortamlar 1. Bölüm
+Weta artworks: Environments Part 2	Weta Çizimleri: Ortamlar 2. Bölüm
+Weta artworks: Environments Part 3	Weta Çizimleri: Ortamlar 3. Bölüm
+Weta artworks: Creatures	Weta Çizimleri: Yaratıklar
+Weta artworks: Kong Part 1	Weta Çizimleri: Kong 1. Bölüm
+Weta artworks: Kong Part 2	Weta Çizimleri: Kong 2. Bölüm
+Weta artworks: Kong Part 3	Weta Çizimleri: Kong 3. Bölüm
+Artworks: Kong Part 4	Konsept Çizimleri: Kong 4. Bölüm
+Peter Jackson interview	Peter Jackson Röportajı
+Philippa Boyens interview	Philippa Boyens Röportajı
+Alternative end	Alternatif Son
+You can now activate the Horizontal flip mode\nin the Video Options menu	Yatay Çevirme modunu artık Grafikler menüsünden etkinleştirebilirsiniz.
+WETA COLLECTOR'S ARTWORK	WETA KOLEKSİYON ÇİZİMLERİ
+Loading	Yükleniyor
+Shaders	Gölgelendiriciler
+Play it from your Steam library, with its artwork.	Oyunu görselleriyle birlikte Steam kütüphanenizden başlatın.
+Chat with players, share feedback, shape the project.	Oyuncularla sohbet edin, görüşlerinizi paylaşın ve projeye katkı sağlayın.

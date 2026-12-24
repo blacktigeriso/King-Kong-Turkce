@@ -1,0 +1,5 @@
+*.patch -text
+*.z binary
+*.tsv text eol=lf
+*.py text eol=lf
+*.md text eol=lf
